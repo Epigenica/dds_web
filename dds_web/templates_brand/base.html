@@ -10,7 +10,7 @@
         <link href="{{ url_for('static', filename='css/dds_{}.css'.format('auto' if not request.cookies.get('ddstheme')
             else request.cookies.get('ddstheme'))) }}"
             rel="stylesheet" id="dds-stylesheet">
-        <link rel="shortcut icon" href="{{ url_for('static', filename='img/favicon.png') }}" type="png">
+        <link rel="shortcut icon" href="{{ url_for('static', filename='img/epigenica_favicon.png') }}" type="image/png">
         <title>{% block page_title %}Data Delivery System{% endblock %}</title>
     </head>
 
